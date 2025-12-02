@@ -77,7 +77,7 @@ public class DijkstracomCaminho {
             Map<Integer, List<Aresta>> grafo = new HashMap<>();
 
             // Construindo o grafo
-            grafo.put(0, Arrays.asList(new Aresta(1, 4), new Aresta(2, 1)));
+            grafo.put(0, Arrays.asList(new Aresta(3, 4), new Aresta(2, 1)));
             grafo.put(1, Arrays.asList(new Aresta(3, 1)));
             grafo.put(2, Arrays.asList(new Aresta(1, 2), new Aresta(3, 5)));
             grafo.put(3, new ArrayList<>()); // vértice sem saída
